@@ -1,5 +1,5 @@
 # SecRAG: Retrieval-Augmented Generation Security Framework
-### IEEE S&P Submission — Code Artifact
+### Archived research code artifact
 
 ---
 
@@ -101,4 +101,4 @@ Results are saved as JSON files to `--output-dir` using the script's filename as
 ---
 
 ## Citation
-If you use this code, please cite our IEEE S&P submission (details to be added upon acceptance).
+For research citation, use the corresponding manuscript's verified title, author list and publication status. This README is an archived implementation guide, not proof of an IEEE S&P acceptance.
