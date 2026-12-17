@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=Secure%20Retrieval-Augmented%20Generation;80%20CVEs%20%C2%B7%20880%20Documents%20%C2%B7%204%20Embedders)](https://git.io/typing-svg)
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
 
 </div>
 
@@ -44,4 +44,4 @@ The existing source snapshot is under [`knowledge-poisoning-rag-defense-main/`](
 ## Attribution
 **Mohan V S**, AI & Robotics · Dayananda Sagar University. This is collaborative research; the full author list and publication details belong to the paper version being cited. See also the [other archived SecRAG implementation](https://github.com/Mohan404040/knowledge-poisoning-rag-defense).
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
